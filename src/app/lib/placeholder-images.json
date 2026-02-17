@@ -1,0 +1,47 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "merch-1",
+      "description": "ShiftMerch Classic Hoodie",
+      "imageUrl": "https://picsum.photos/seed/merch1/800/600",
+      "imageHint": "hoodie sweatshirt"
+    },
+    {
+      "id": "merch-2",
+      "description": "Merch Master Mug",
+      "imageUrl": "https://picsum.photos/seed/merch2/800/600",
+      "imageHint": "ceramic mug"
+    },
+    {
+      "id": "merch-3",
+      "description": "Shift Flow Water Bottle",
+      "imageUrl": "https://picsum.photos/seed/merch3/800/600",
+      "imageHint": "water bottle"
+    },
+    {
+      "id": "blanket-1",
+      "description": "Arctic Shift Blanket",
+      "imageUrl": "https://picsum.photos/seed/blanket1/800/600",
+      "imageHint": "wool blanket"
+    },
+    {
+      "id": "blanket-2",
+      "description": "Summer Breeze Throw",
+      "imageUrl": "https://picsum.photos/seed/blanket2/800/600",
+      "imageHint": "cotton throw"
+    },
+    {
+      "id": "blanket-3",
+      "description": "Nomad Travel Fleece",
+      "imageUrl": "https://picsum.photos/seed/blanket3/800/600",
+      "imageHint": "fleece blanket"
+    },
+    {
+      "id": "blanket-4",
+      "description": "Premium Weighted Blanket",
+      "imageUrl": "https://picsum.photos/seed/blanket4/800/600",
+      "imageHint": "weighted blanket"
+    }
+  ]
+}
